@@ -1,0 +1,1 @@
+Worked on testing an Amazon-like e-commerce web application to ensure high-quality functionality, performance, and usability. Participated in the Software Testing Life Cycle (STLC), including requirement analysis, test planning, test case design, test execution, defect reporting, and regression testing.
